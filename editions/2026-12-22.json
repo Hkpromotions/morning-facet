@@ -1,0 +1,198 @@
+{
+ "lead": {
+  "title": "India's diamond exports fell 20% in November",
+  "deck": "Trade deals with the US, EU and Canada promise tariff relief, but they arrive as shipments keep shrinking.",
+  "body": [
+   "India's polished diamond exports dropped 20% in November. The fall points to continued weakness in global diamond trade.",
+   "Trade agreements between India and the US, the European Union and Canada are expected to ease the tariff pressure on the industry.",
+   "Separately, De Beers is reported to have cut its 2027 rough allocations to sightholders by about 20%, which affects supply for Indian cutters."
+  ],
+  "source": "The Diamond Press",
+  "url": "https://www.thediamondpress.com/post/tariff-relief-rough-supply-cuts",
+  "day": "21 Dec"
+ },
+ "prices": {
+  "title": "Small stones lost the most again in November, and 3 carats slipped too.",
+  "a": "October",
+  "b": "November",
+  "rows": [
+   [
+    "0.30 ct",
+    -5.5,
+    -4.4
+   ],
+   [
+    "0.50 ct",
+    -2.2,
+    -0.7
+   ],
+   [
+    "1 ct",
+    -0.9,
+    -0.4
+   ],
+   [
+    "3 ct",
+    0.9,
+    -2
+   ]
+  ],
+  "source": "Rapaport RAPI, round D–H, IF–VS2, monthly change in asking prices",
+  "url": "https://rapaport.com/news/small-diamond-prices-fall-further-as-inventories-rise/"
+ },
+ "figures": [
+  {
+   "n": "20%",
+   "label": "Fall in India's polished diamond exports in November",
+   "source": "The Diamond Press",
+   "url": "https://www.thediamondpress.com/post/tariff-relief-rough-supply-cuts"
+  },
+  {
+   "n": "₹1,100 crore",
+   "label": "Size of Surat lab-grown maker Anjali Labtech's share offer",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/anjali-labtech-ipo-opens-today-why-brokerages-recommend-subscribing-126121800126_1.html"
+  },
+  {
+   "n": "51%",
+   "label": "Share of new US engagement ring appraisals with lab-grown stones in early 2026",
+   "source": "Jewellery World",
+   "url": "https://jewelleryworld.net.au/business/jewellery-trends-2027/"
+  }
+ ],
+ "stories": [
+  {
+   "desk": "india",
+   "title": "Canada pact targets $2bn in Indian exports",
+   "text": "GJEPC says the India–Canada trade pact could lift Indian gem and jewellery exports to $2 billion within three years. Surat makers expect duty-free access, lower tariffs and the chance to source rough diamonds directly.",
+   "source": "Gujarat Samachar",
+   "url": "https://english.gujaratsamachar.com/news/business/gjepc-says-india-canada-pact-to-boost-gems-and-jewellery-exports-targets-dollar2-billion-gujarat-may-benefit-27236867370",
+   "day": "13 Dec"
+  },
+  {
+   "desk": "india",
+   "title": "India offers tax break to foreign rough sellers",
+   "text": "Parliament passed a law giving eligible foreign companies a 15-year income tax exemption on rough diamonds sold through India's Special Notified Zones. Commentators say it could change how the global trade routes rough stones.",
+   "source": "The Diamond Press",
+   "url": "https://www.thediamondpress.com/blog",
+   "day": "20 Dec"
+  },
+  {
+   "desk": "india",
+   "title": "Customs chief tours new Surat trading zone",
+   "text": "The Ahmedabad chief commissioner of customs visited GJEPC and toured the newly set up Special Notified Zone inside the Surat Diamond Bourse on 11 December, as the zone prepares to handle rough diamond trade.",
+   "source": "GJEPC Solitaire",
+   "url": "https://gjepc.org/solitaire/gjepc-hosts-ahmedabad-customs-chief-commissioner-reviews-new-snz-at-surat-diamond-bourse/",
+   "day": "14 Dec"
+  },
+  {
+   "desk": "india",
+   "title": "Surat lab-grown maker's share sale draws bids",
+   "text": "Anjali Labtech's ₹1,100 crore share offer opened on 18 December at ₹512–539 a share and closes today. It was 3.09 times subscribed on day one. A broker note warns of falling lab-grown prices.",
+   "source": "Dhan",
+   "url": "https://dhan.co/blog/ipo/anjali-labtech-ipo-should-you-apply/",
+   "day": "22 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "Actress's 24-carat ring fetches over $500,000",
+   "text": "A 24.63-carat diamond ring once owned by a US actress sold at John Moran Auctioneers for more than half a million dollars, according to Rapaport's coverage of the sale.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/",
+   "day": "21 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "US retail sales flat before Christmas",
+   "text": "US retail sales as a whole were flat in the final shopping stretch, as consumers held back and waited for last-minute deals, Rapaport reports. The wholesale market was busy in the last full week before the holidays.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/us-retail-sales-flat-as-consumers-wait-for-last-minute-deals/",
+   "day": "21 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "Pink diamond distributors set up provenance body",
+   "text": "A group of distributors has launched a Provenance Foundation for pink diamonds. Rapaport lists the launch among its top stories this week, as pinks continue to draw attention from collectors and the trade.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/distributors-launch-provenance-foundation-for-pink-diamonds/",
+   "day": "21 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "Nonbank lenders gain share in diamond finance",
+   "text": "Nonbank lenders have expanded their share of diamond trade financing as traditional banks step back, according to the head of Del Gatto Finance Group, speaking in a Rapaport video podcast.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/",
+   "day": "21 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Alrosa pushes for a Russian cutting cluster",
+   "text": "Alrosa's chief met Russia's deputy finance minister and the Smolensk governor to advance a domestic diamond cutting cluster in Smolensk and Yakutia, part of Russia's drive to do more manufacturing at home.",
+   "source": "The Diamond Press",
+   "url": "https://www.thediamondpress.com/blog",
+   "day": "20 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Israel's bourse asks new government for US tariff relief",
+   "text": "The Israel Diamond Exchange has urged the incoming prime minister to seek an exemption from US tariffs for Israeli diamonds, Rapaport reports, as India and others secure trade deals that mention diamonds.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/israel-diamond-exchange-urges-new-prime-minister-to-seek-us-tariff-exemption/",
+   "day": "21 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Chinese lab-grown glut pushes makers to chip cooling",
+   "text": "A report cited by The Jewelry Wire says oversupply of lab-grown diamonds in China is pushing some producers away from jewellery and towards industrial use in cooling for AI chips.",
+   "source": "The Jewelry Wire",
+   "url": "https://thejewelrywire.substack.com/p/the-jewelry-wire-sunday-list-of-links-0cd",
+   "day": "20 Dec"
+  }
+ ],
+ "trends": [
+  {
+   "when": "Now",
+   "title": "Lab-grown stones dominate US engagement appraisals",
+   "text": "BriteCo data shows lab-grown diamonds were 51% of newly appraised US engagement rings in early 2026, up from 5.9% in 2019.",
+   "source": "Jewellery World",
+   "url": "https://jewelleryworld.net.au/business/jewellery-trends-2027/"
+  },
+  {
+   "when": "Now",
+   "title": "Lab-grown prices fell faster than natural",
+   "text": "Over the past year natural diamond prices fell 12.15% and lab-grown prices fell 22.08%, leaving retailers with older lab-grown stock facing pricing pressure.",
+   "source": "Uni Diamonds",
+   "url": "https://www.uni.diamonds/natural-vs-lab-grown-diamonds-2027"
+  },
+  {
+   "when": "Now",
+   "title": "Lab-grown buyers choose bigger stones",
+   "text": "A UK jeweller reports that 46% of its lab-grown rings sold in 2026 were two carats or more, and average carat weight rose 22%.",
+   "source": "Queensmith",
+   "url": "https://www.queensmith.co.uk/lab-grown-diamond-trends-report"
+  },
+  {
+   "when": "Next",
+   "title": "Bigger, bolder designs on 2027 runways",
+   "text": "Spring and summer 2027 shows featured oversized earrings and sculptural collars. High gold prices may push designers towards texture and form rather than simply smaller pieces.",
+   "source": "Jewellery World",
+   "url": "https://jewelleryworld.net.au/business/jewellery-trends-2027/"
+  },
+  {
+   "when": "Next",
+   "title": "Bezels, tennis styles and green stones forecast",
+   "text": "One retailer's 2027 forecast lists bold yellow gold, bezel and tennis settings, coloured gemstones, especially green, and elongated cuts such as ovals. It calls bigger lab-grown stones a default choice.",
+   "source": "Avianne & Co",
+   "url": "https://www.avianneandco.com/blogs/the-avianne-guide/jewelry-trends-2027"
+  },
+  {
+   "when": "Next",
+   "title": "Lab-grown prices seen sliding again in 2027",
+   "text": "One industry statistics roundup expects lab-grown prices to keep falling or settle at a lower level in 2027, because production capacity can be adjusted easily.",
+   "source": "Gitnux",
+   "url": "https://gitnux.org/gems-and-jewellery-industry-statistics/"
+  }
+ ],
+ "date": "2026-12-22"
+}

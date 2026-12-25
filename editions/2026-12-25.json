@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-25",
+ "lead": {
+  "title": "Surat zone sets rough sale for 29 December",
+  "deck": "A Dubai-based seller will offer rough inside the Surat Diamond Bourse, under rules that can exempt foreign sellers from income tax.",
+  "body": [
+   "Star Gems DMCC, a UAE company, will hold a rough diamond sale in Surat on 29 December. It takes place in the special notified zone at the Surat International Di-Trade Centre, inside the Surat Diamond Bourse. About 80 to 100 leading rough importers from across India are expected.",
+   "The sale puts to use the tax break for foreign rough sellers that this paper covered on 22 December. Section 13F of the Income-tax Act lets eligible foreign companies earn from rough sales in a notified zone without paying income tax, if they meet certain conditions.",
+   "The Blunt Times calls it India's first rough diamond sale. That needs care: DeshGujarat reported rough shows and auctions at the bourse in March and April, with Star Gems among the exhibitors. India processes about 90% of the world's rough, according to the report."
+  ],
+  "source": "The Blunt Times",
+  "url": "https://theblunttimes.in/surat-to-host-indias-first-rough-diamond-sale-on-december-29/80070/",
+  "day": "24 Dec"
+ },
+ "prices": {
+  "title": "Small stones lost the most again in November, and 3 carats slipped too.",
+  "a": "October",
+  "b": "November",
+  "rows": [
+   [
+    "0.30 ct",
+    -5.5,
+    -4.4
+   ],
+   [
+    "0.50 ct",
+    -2.2,
+    -0.7
+   ],
+   [
+    "1 ct",
+    -0.9,
+    -0.4
+   ],
+   [
+    "3 ct",
+    0.9,
+    -2
+   ]
+  ],
+  "source": "Rapaport RAPI, round D–H, IF–VS2, monthly change in asking prices",
+  "url": "https://rapaport.com/news/small-diamond-prices-fall-further-as-inventories-rise/"
+ },
+ "figures": [
+  {
+   "n": "80–100",
+   "label": "Rough importers expected at Surat's sale on 29 December",
+   "source": "The Blunt Times",
+   "url": "https://theblunttimes.in/surat-to-host-indias-first-rough-diamond-sale-on-december-29/80070/"
+  },
+  {
+   "n": "+1%",
+   "label": "Growth in US holiday jewellery spending, against 6% for all spending",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/jewelry-spending-edges-up-during-holiday-season-mastercard/"
+  },
+  {
+   "n": "22×",
+   "label": "What a 3-carat natural diamond costs compared with a similar lab-grown one",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends"
+  }
+ ],
+ "stories": [
+  {
+   "desk": "india",
+   "title": "Gold futures rise while shop rates hold",
+   "text": "MCX February gold rose 0.73% to ₹1,25,183 per 10 grams on Thursday morning. Flickonclick kept its general 24-carat rate at ₹1,26,110, the same as on 23 December. APAC Media quoted ₹1,25,810, against ₹1,24,240 a day earlier.",
+   "source": "Flickonclick",
+   "url": "https://www.flickonclick.com/gold-price-today-december-24-2026/",
+   "day": "24 Dec"
+  },
+  {
+   "desk": "india",
+   "title": "Platinum partners in India report 40–50% growth",
+   "text": "Platinum Guild International says its top partners in India grew 40–50% by value in the third quarter, while volumes stayed broadly stable. The figures are the trade body's own. It expects festive and wedding buying to lift demand further.",
+   "source": "Platinum Guild International, via INSTORE",
+   "url": "https://instoremag.com/platinum-jewellery-proves-resilient-and-gains-ground-amid-varied-market-conditions/",
+   "day": "23 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "US jewellery spending rises just 1%",
+   "text": "Jewellery trailed other US holiday spending from 1 November to 20 December, Mastercard data show. Total spending grew 6%, the most since 2022, and electronics 18%. Visa separately put US retail holiday sales up 5%.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/jewelry-spending-edges-up-during-holiday-season-mastercard/",
+   "day": "23 Dec"
+  },
+  {
+   "desk": "money",
+   "title": "US consumer confidence drops sharply in December",
+   "text": "The Conference Board's index fell to 92.2 from a revised 102.4 in November. Plans to buy homes and cars weakened. Confidence rose slightly among households earning $125,000 or more, and the over-55s also felt better.",
+   "source": "National Jeweler",
+   "url": "https://nationaljeweler.com/articles/15618-consumer-confidence-falls-in-december-amid-inflation-rising-interest-rates",
+   "day": "23 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Three-carat lab-grown prices fall 30% in a year",
+   "text": "A 3-carat lab-grown diamond now costs under $2,500, analyst Paul Zimnisky told Axios. A comparable natural stone costs about 22 times as much. Natural prices are also well below their 2023 peak, at $52,460 against $80,950.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends",
+   "day": "24 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Russian rough finds new routes after sanctions",
+   "text": "Kimberley Process data seen by Rapaport show China's share of Russian rough rising sharply from 2023, while EU purchases fell to zero. Russia has mined millions of carats more than it exported since the war began. Rapaport's public summary gives no exact shares.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/rapaport-intelligence-report-new-routes-for-russian-diamonds/",
+   "day": "23 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Namibia names a new diamond board",
+   "text": "Filadelphia Mbingeneeko stays on as chair of the Diamond Board of Namibia, with Willy Mertens as deputy and seven directors. The board says it will focus on governance, sustainable development and making diamond wealth benefit Namibians.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/diamond-board-of-namibia-names-new-board-members/",
+   "day": "24 Dec"
+  },
+  {
+   "desk": "world",
+   "title": "Gottlieb takes lab-grown line to independent shops",
+   "text": "Designer Stephanie Gottlieb is offering her lab-grown diamond jewellery to independent retailers for the first time. The wholesale line, made with Sofer Jewelry, starts with 85 styles, from everyday pieces to designs of more than 40 carats.",
+   "source": "INSTORE",
+   "url": "https://instoremag.com/stephanie-gottlieb-lab-grown-diamond-wholesale-new-collections/",
+   "day": "24 Dec"
+  }
+ ],
+ "trends": [
+  {
+   "when": "Now",
+   "title": "Three carats overtakes one in searches",
+   "text": "Three carats has passed one carat to become the second most searched diamond size on Google this year, behind two carats. The searches cover diamonds in general, natural and lab-grown.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends"
+  },
+  {
+   "when": "Now",
+   "title": "Marks and warmth gain appeal",
+   "text": "Olivia Landau of The Clear Cut says some shoppers now welcome warmer colours, visible inclusions and uneven symmetry, as large colourless stones become easier to buy. This is one retailer's view, not a survey.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends"
+  },
+  {
+   "when": "Now",
+   "title": "Princess cuts are being asked for again",
+   "text": "Rapaport's 17 December market comment notes reports of demand for princess cuts after a long weak period. Prices for the shape remain low.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/market-comment/market-comment-december-17-2026/"
+  },
+  {
+   "when": "Now",
+   "title": "Small stones are back at January prices",
+   "text": "Rapaport's index for 0.30-carat diamonds has fallen back to where it stood on 1 January, after a sharp drop in recent weeks. The 0.50-carat index has also declined.",
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/rapaport-intelligence-report-new-routes-for-russian-diamonds/"
+  },
+  {
+   "when": "Next",
+   "title": "Smaller naturals could win back interest",
+   "text": "Paul Zimnisky thinks very large lab-grown stones may start to look like costume jewellery, which would renew interest in smaller naturals. Jewellers who spoke to Axios have not yet seen a wide move that way.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends"
+  },
+  {
+   "when": "Next",
+   "title": "UAE and India platinum may pick up",
+   "text": "Platinum Guild International expects demand in India and the UAE to improve in the fourth quarter, helped by festivals, weddings and postponed purchases. It is the trade body's own outlook.",
+   "source": "Platinum Guild International, via INSTORE",
+   "url": "https://instoremag.com/platinum-jewellery-proves-resilient-and-gains-ground-amid-varied-market-conditions/"
+  }
+ ],
+ "days": [],
+ "charts": [
+  {
+   "type": "change",
+   "title": "Jewellery lags the US holiday season",
+   "note": "Change in US spending from a year earlier, 1 November to 20 December, in percent, Mastercard data.",
+   "suf": "%",
+   "items": [
+    {
+     "l": "Electronics",
+     "v": 18
+    },
+    {
+     "l": "All spending",
+     "v": 6
+    },
+    {
+     "l": "Restaurants",
+     "v": 6
+    },
+    {
+     "l": "Clothing",
+     "v": 3
+    },
+    {
+     "l": "Jewellery",
+     "v": 1
+    }
+   ],
+   "source": "Rapaport",
+   "url": "https://rapaport.com/news/jewelry-spending-edges-up-during-holiday-season-mastercard/",
+   "day": "23 Dec"
+  },
+  {
+   "type": "bars",
+   "title": "Natural costs about 22 times lab-grown",
+   "note": "Median US-dollar retail price of a 3-carat round, near-colourless, VS clarity. Series runs from 2020 to 2026; only these points are published.",
+   "pre": "$",
+   "items": [
+    {
+     "l": "Natural, 2023 peak",
+     "v": 80950,
+     "t": "$80,950"
+    },
+    {
+     "l": "Natural, latest",
+     "v": 52460,
+     "t": "$52,460"
+    },
+    {
+     "l": "Lab-grown, start of series",
+     "v": 28875,
+     "t": "$28,875"
+    },
+    {
+     "l": "Lab-grown, latest",
+     "v": 2385,
+     "t": "$2,385"
+    }
+   ],
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends",
+   "day": "24 Dec"
+  },
+  {
+   "type": "compare",
+   "title": "US shoppers feel worse on every measure",
+   "note": "Conference Board index points, November (revised) against December 2026.",
+   "a": "November",
+   "b": "December",
+   "items": [
+    {
+     "l": "Overall confidence",
+     "a": 102.4,
+     "b": 92.2
+    },
+    {
+     "l": "Present situation",
+     "a": 131.3,
+     "b": 119.9
+    },
+    {
+     "l": "Expectations",
+     "a": 83,
+     "b": 73.8
+    }
+   ],
+   "source": "National Jeweler",
+   "url": "https://nationaljeweler.com/articles/15618-consumer-confidence-falls-in-december-amid-inflation-rising-interest-rates",
+   "day": "23 Dec"
+  },
+  {
+   "type": "line",
+   "title": "Delhi gold is ₹1,520 lower than last week",
+   "note": "24-carat gold in Delhi, rupees per 10 grams, before tax. The scale does not start at zero. Delhi rates run about ₹150 above the general rate charted on 24 December.",
+   "pre": "₹",
+   "items": [
+    {
+     "l": "17 Dec",
+     "v": 127790,
+     "t": "₹1,27,790"
+    },
+    {
+     "l": "18 Dec",
+     "v": 127530,
+     "t": "₹1,27,530"
+    },
+    {
+     "l": "19 Dec",
+     "v": 127630,
+     "t": "₹1,27,630"
+    },
+    {
+     "l": "20 Dec",
+     "v": 127630,
+     "t": "₹1,27,630"
+    },
+    {
+     "l": "21 Dec",
+     "v": 127190,
+     "t": "₹1,27,190"
+    },
+    {
+     "l": "22 Dec",
+     "v": 126040,
+     "t": "₹1,26,040"
+    },
+    {
+     "l": "23 Dec",
+     "v": 126260,
+     "t": "₹1,26,260"
+    },
+    {
+     "l": "24 Dec",
+     "v": 126270,
+     "t": "₹1,26,270"
+    }
+   ],
+   "source": "Flickonclick",
+   "url": "https://www.flickonclick.com/gold-price-today-december-24-2026/",
+   "day": "24 Dec"
+  }
+ ],
+ "ideas": {
+  "as": "2026-12-25",
+  "items": [
+   {
+    "kind": "video",
+    "format": "Reel, 15 seconds",
+    "title": "One, two, three carats",
+    "why": "Three carats has overtaken one carat to become the second most searched diamond size on Google this year, behind two carats.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends",
+    "frames": [
+     {
+      "t": "0-3s",
+      "say": "One round diamond on a fingertip",
+      "tone": "ink",
+      "art": "Round",
+      "big": "1 ct"
+     },
+     {
+      "t": "3-7s",
+      "say": "A two-carat round, same distance, same light",
+      "tone": "blue",
+      "art": "Round",
+      "big": "2 ct"
+     },
+     {
+      "t": "7-11s",
+      "say": "A three-carat round, camera does not move",
+      "tone": "paper",
+      "art": "Round",
+      "big": "3 ct"
+     },
+     {
+      "t": "11-15s",
+      "say": "All three side by side",
+      "tone": "ink",
+      "big": "Which one?"
+     }
+    ],
+    "hook": "This is what the numbers look like",
+    "cap": "Carats are a weight, but we all picture a size.\nWhich of these three feels most like you?",
+    "prompt": "Vertical 9:16, 5 seconds. Three round brilliant diamonds of increasing size stand in a row on dark slate. The diamonds stay perfectly rigid with unchanged facets. Only a soft band of light travels slowly from left to right. Locked camera, macro lens, shallow depth of field, no people, no text."
+   },
+   {
+    "kind": "video",
+    "format": "Reel, 12 seconds",
+    "title": "The long line of a marquise",
+    "why": "Rapaport's 17 December comment calls marquise the most expensive fancy shape and says high-quality stones are in short supply.",
+    "source": "Rapaport",
+    "url": "https://rapaport.com/market-comment/market-comment-december-17-2026/",
+    "frames": [
+     {
+      "t": "0-3s",
+      "say": "Darkness, then one thin line of light",
+      "tone": "ink",
+      "big": "Look closer"
+     },
+     {
+      "t": "3-6s",
+      "say": "Light runs from point to point",
+      "tone": "blue",
+      "art": "Marquise"
+     },
+     {
+      "t": "6-9s",
+      "say": "The full shape, seen from above",
+      "tone": "paper",
+      "art": "Marquise",
+      "big": "Marquise"
+     },
+     {
+      "t": "9-12s",
+      "say": "Marquise beside a round, for comparison",
+      "tone": "ink",
+      "art": "Round",
+      "big": "Or round?"
+     }
+    ],
+    "hook": "One shape, two points, a long line",
+    "cap": "Some shapes ask you to follow them from end to end.\nWhat does a marquise remind you of?",
+    "prompt": "Vertical 9:16, 5 seconds. A single marquise-cut diamond lies on black velvet, seen from above. The diamond stays completely rigid with unchanged facets. A narrow beam of light sweeps slowly from one point to the other while the camera drifts closer by a few centimetres. No people, no text."
+   },
+   {
+    "kind": "graphic",
+    "format": "Carousel, 4 slides",
+    "title": "The hands behind the shine",
+    "why": "India processes about 90% of the world's rough diamonds, and Surat's bourse zone hosts a rough sale on 29 December.",
+    "source": "The Blunt Times",
+    "url": "https://theblunttimes.in/surat-to-host-indias-first-rough-diamond-sale-on-december-29/80070/",
+    "frames": [
+     {
+      "t": "Slide 1",
+      "say": "Large number on a plain dark ground",
+      "tone": "ink",
+      "big": "90%"
+     },
+     {
+      "t": "Slide 2",
+      "say": "A rough stone, unpolished, in soft light",
+      "tone": "paper",
+      "big": "Rough"
+     },
+     {
+      "t": "Slide 3",
+      "say": "The same idea, now a finished round",
+      "tone": "blue",
+      "art": "Round",
+      "big": "Polished"
+     },
+     {
+      "t": "Slide 4",
+      "say": "A quiet thank-you to the people who polish",
+      "tone": "paper",
+      "big": "Thank you"
+     }
+    ],
+    "hook": "Most diamonds pass through Indian hands",
+    "cap": "Behind each finished stone is someone who worked on it with patience.\nWho taught you to care about the small details?",
+    "prompt": "4:5 image. One natural rough diamond crystal rests on a worn wooden workbench beside a small folded paper parcel, warm side light, calm and honest mood. The top third is empty dark space for a headline. No people, no text, no logos."
+   },
+   {
+    "kind": "graphic",
+    "format": "Carousel, 4 slides",
+    "title": "The mark that is only yours",
+    "why": "Olivia Landau of The Clear Cut says some shoppers now welcome inclusions and warmer colours that were once seen as flaws.",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/24/diamond-engagement-ring-size-lab-grown-trends",
+    "frames": [
+     {
+      "t": "Slide 1",
+      "say": "A cushion diamond, seen very close",
+      "tone": "ink",
+      "art": "Cushion",
+      "big": "Look inside"
+     },
+     {
+      "t": "Slide 2",
+      "say": "A thin circle marks one tiny inclusion",
+      "tone": "paper",
+      "art": "Cushion",
+      "big": "Right here"
+     },
+     {
+      "t": "Slide 3",
+      "say": "The same shape in a warmer tone",
+      "tone": "blue",
+      "art": "Cushion",
+      "tint": "champagne"
+     },
+     {
+      "t": "Slide 4",
+      "say": "One line of text, much empty space",
+      "tone": "paper",
+      "big": "Only one"
+     }
+    ],
+    "hook": "This tiny mark took nature a long time",
+    "cap": "Not every mark needs to be hidden.\nWhat small imperfection do you love in something you own?",
+    "prompt": "4:5 image. Extreme close-up of one antique-style cushion-cut diamond with a faint warm tone and one tiny natural inclusion visible, resting on cream paper, soft window light. The upper half is empty cream space for a headline. No people, no text, no logos."
+   }
+  ]
+ }
+}

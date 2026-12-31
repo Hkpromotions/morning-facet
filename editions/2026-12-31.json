@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-31",
+ "lead": {
+  "title": "Americans spend more on jewellery but buy less",
+  "deck": "An analyst puts 2026 spending up 6.3% while the number of pieces sold fell 4.7%.",
+  "body": [
+   "US jewellery sales will reach an estimated $93.3 billion in 2026, according to analyst Edahn Golan's yearly review, which IDEX reported on 30 December. Spending has now outpaced the number of pieces sold for three years running, and the gap widened this year. Our 25 December paper carried Mastercard's figure of 1% growth, but that covered only 1 November to 20 December.",
+   "The growth is at the higher end. Data from about 2,500 US specialist shops, collected by Tenoris, a firm Golan co-founded, show sales of pieces at $1,500 and above up 11% in number and 12% in value this year. Below $1,500, the number sold fell 12.3% and the value 9.5%.",
+   "The picture for natural stones is mixed. The average price of a natural diamond engagement ring rose 8.8%, yet Golan estimates that natural diamonds under two carats lost about 20% of their value in 2026. That is a much steeper fall than the 2.59% drop in IDEX's own polished index, which we printed on 26 December and which measures wholesale asking prices more widely."
+  ],
+  "day": "30 Dec",
+  "source": "IDEX Online",
+  "url": "https://idexonline.com/FullArticle?Id=51587"
+ },
+ "prices": {
+  "title": "Small stones lost the most again in November, and 3 carats slipped too.",
+  "a": "October",
+  "b": "November",
+  "rows": [
+   [
+    "0.30 ct",
+    -5.5,
+    -4.4
+   ],
+   [
+    "0.50 ct",
+    -2.2,
+    -0.7
+   ],
+   [
+    "1 ct",
+    -0.9,
+    -0.4
+   ],
+   [
+    "3 ct",
+    0.9,
+    -2
+   ]
+  ],
+  "source": "Rapaport RAPI, round D–H, IF–VS2, monthly change in asking prices",
+  "url": "https://rapaport.com/news/small-diamond-prices-fall-further-as-inventories-rise/"
+ },
+ "figures": [
+  {
+   "n": "$93.3bn",
+   "label": "Estimated US jewellery sales in 2026",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "n": "₹2,200",
+   "label": "Gap between four chains' 22-carat gold rates, per 10 grams",
+   "source": "Ascendants",
+   "url": "https://ascendants.in/spotlight/gold-rate-today-december-30-tanishq-malabar-kalyan-joyalukkas-22k-gold-price/"
+  },
+  {
+   "n": "30%",
+   "label": "How far one Indian gold fund stood below its January record on 29 December",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/gold-price-crash-2026-gold-down-36-percent-from-january-record-high-mcx-gold-rebound-budget-2027-30-december-2026"
+  }
+ ],
+ "stories": [
+  {
+   "desk": "india",
+   "title": "Gold dips, and shop rates differ by ₹2,200",
+   "text": "24-carat gold slipped ₹210 to ₹1,23,830 per 10 grams on 30 December, by one benchmark. Among four chains, Tanishq quoted the highest 22-carat rate, ₹1,17,050, and Malabar the lowest, ₹1,14,850. Trackers differ: yesterday we printed ₹1,25,440 from another source.",
+   "day": "30 Dec",
+   "source": "Ascendants",
+   "url": "https://ascendants.in/spotlight/gold-rate-today-december-30-tanishq-malabar-kalyan-joyalukkas-22k-gold-price/"
+  },
+  {
+   "desk": "money",
+   "title": "Jeweller shares climb in gold's falling year",
+   "text": "Kalyan Jewellers shares gained 49.3% and Titan 19.8% in the year to 29 December. The Nippon India gold fund closed that day at ₹102.52, down from ₹113.03 a year earlier and 30% below its 29 January record. Lender Muthoot Finance lost 33.3%.",
+   "day": "30 Dec",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/gold-price-crash-2026-gold-down-36-percent-from-january-record-high-mcx-gold-rebound-budget-2027-30-december-2026"
+  },
+  {
+   "desk": "world",
+   "title": "Cibjo's Cavalieri named diamond person of 2026",
+   "text": "The Diamond Press chose Gaetano Cavalieri, president of the World Jewellery Confederation. In September the body made \"synthetic\" the only descriptor for lab-made diamonds and gemstones in its Blue Books. The pick is the publication's own and marks a year of debate over wording.",
+   "day": "30 Dec",
+   "source": "The Diamond Press",
+   "url": "https://www.thediamondpress.com/post/the-2026-diamond-person-of-the-year"
+  },
+  {
+   "desk": "world",
+   "title": "Texas jeweller opens free AI diamond guide",
+   "text": "Paul Hargrave of Robson's Jewelers has launched a public test version of Veriloupe. Shoppers can compare natural and lab-grown diamonds, read grading reports and try rings on virtually. It sells no jewellery. The details come from the company's own press release.",
+   "day": "29 Dec",
+   "source": "INSTORE",
+   "url": "https://instoremag.com/fourth-generation-jeweler-launches-veriloupe-a-free-ai-powered-jewelry-education-platform/"
+  }
+ ],
+ "trends": [
+  {
+   "when": "Now",
+   "title": "Lab-grown leads US engagement ring sales",
+   "text": "Lab-grown stones made up 60% of US engagement ring sales in 2026 and natural 40%, Edahn Golan estimates. Average lab-grown ring prices stayed broadly flat, while natural ones rose 8.8%.",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "when": "Now",
+   "title": "Cheaper jewellery is losing buyers",
+   "text": "In about 2,500 US specialist shops, pieces under $1,500 are selling in smaller numbers than last year, while those at $1,500 and above are growing. Golan calls it a K-shaped economy.",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "when": "Next",
+   "title": "Demand may shift to larger natural stones",
+   "text": "Golan expects overall demand for natural diamonds to keep falling in 2027, with buyers preferring larger, higher-priced stones. This is one analyst's forecast.",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "when": "Next",
+   "title": "World diamond output may shrink further",
+   "text": "Global production could fall to 95 million carats or less in 2027, by Golan's estimate. It is a forecast, not a reported figure.",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "when": "Next",
+   "title": "US diamond wording rules face a 2028 review",
+   "text": "The Federal Trade Commission is due to review its Jewelry Guides in 2028. In 2018 it dropped the word natural from its definition of a diamond.",
+   "source": "The Diamond Press",
+   "url": "https://www.thediamondpress.com/post/the-2026-diamond-person-of-the-year"
+  }
+ ],
+ "days": [],
+ "charts": [
+  {
+   "type": "change",
+   "title": "US spending rises as pieces sold fall",
+   "note": "Percent change on the year before in US jewellery sales value and number of items sold. Analyst estimates.",
+   "pre": "",
+   "suf": "%",
+   "items": [
+    {
+     "l": "2024 spending",
+     "v": 1.4
+    },
+    {
+     "l": "2024 pieces",
+     "v": -1.4
+    },
+    {
+     "l": "2025 spending",
+     "v": 1.9
+    },
+    {
+     "l": "2025 pieces",
+     "v": -5.6
+    },
+    {
+     "l": "2026 spending",
+     "v": 6.3
+    },
+    {
+     "l": "2026 pieces",
+     "v": -4.7
+    }
+   ],
+   "day": "30 Dec",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "type": "change",
+   "title": "Only pricier jewellery grew this year",
+   "note": "Percent change, year to date, at about 2,500 US specialist jewellery shops. Tenoris data.",
+   "pre": "",
+   "suf": "%",
+   "items": [
+    {
+     "l": "$1,500 and up, value",
+     "v": 12
+    },
+    {
+     "l": "$1,500 and up, pieces",
+     "v": 11
+    },
+    {
+     "l": "Under $1,500, value",
+     "v": -9.5
+    },
+    {
+     "l": "Under $1,500, pieces",
+     "v": -12.3
+    }
+   ],
+   "day": "30 Dec",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "type": "share",
+   "title": "Six in ten engagement sales are lab-grown",
+   "note": "Percent of US engagement ring sales in 2026, by type of diamond. Analyst estimate.",
+   "pre": "",
+   "suf": "%",
+   "items": [
+    {
+     "l": "Lab-grown",
+     "v": 60
+    },
+    {
+     "l": "Natural",
+     "v": 40
+    }
+   ],
+   "day": "30 Dec",
+   "source": "IDEX Online",
+   "url": "https://idexonline.com/FullArticle?Id=51587"
+  },
+  {
+   "type": "bars",
+   "title": "Tanishq's gold rate is highest of four",
+   "note": "Rupees per 10 grams of 22-carat gold quoted by four chains, 30 December.",
+   "pre": "₹",
+   "suf": "",
+   "items": [
+    {
+     "l": "Tanishq",
+     "v": 117050,
+     "t": "₹1,17,050"
+    },
+    {
+     "l": "Kalyan",
+     "v": 116550,
+     "t": "₹1,16,550"
+    },
+    {
+     "l": "Joyalukkas",
+     "v": 116550,
+     "t": "₹1,16,550"
+    },
+    {
+     "l": "Malabar",
+     "v": 114850,
+     "t": "₹1,14,850"
+    }
+   ],
+   "day": "30 Dec",
+   "source": "Ascendants",
+   "url": "https://ascendants.in/spotlight/gold-rate-today-december-30-tanishq-malabar-kalyan-joyalukkas-22k-gold-price/"
+  },
+  {
+   "type": "line",
+   "title": "A gold fund never regained January's record",
+   "note": "Closing price in rupees of Nippon India Gold BeES on seven dates, 29 December 2025 to 29 December 2026. Gaps between dates vary, and the scale does not start at zero.",
+   "pre": "₹",
+   "suf": "",
+   "items": [
+    {
+     "l": "29 Dec 25",
+     "v": 113.03
+    },
+    {
+     "l": "29 Jan",
+     "v": 146.53
+    },
+    {
+     "l": "30 Mar",
+     "v": 121.19
+    },
+    {
+     "l": "29 May",
+     "v": 128.65
+    },
+    {
+     "l": "31 Aug",
+     "v": 127.32
+    },
+    {
+     "l": "30 Oct",
+     "v": 115.23
+    },
+    {
+     "l": "29 Dec",
+     "v": 102.52
+    }
+   ],
+   "day": "30 Dec",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/gold-price-crash-2026-gold-down-36-percent-from-january-record-high-mcx-gold-rebound-budget-2027-30-december-2026"
+  }
+ ],
+ "ideas": {
+  "as": "2026-12-31",
+  "items": [
+   {
+    "kind": "video",
+    "format": "Reel, 15 seconds",
+    "title": "Fewer pieces, chosen slowly",
+    "why": "Americans bought an estimated 4.7% fewer pieces of jewellery in 2026 but spent 6.3% more. The idea is about choosing one piece with care.",
+    "frames": [
+     {
+      "t": "0-4s",
+      "say": "Five diamonds wait in a row",
+      "tone": "paper",
+      "art": "Round",
+      "big": "Five"
+     },
+     {
+      "t": "4-8s",
+      "say": "Light leaves all but two",
+      "tone": "blue",
+      "art": "Oval",
+      "big": "Two"
+     },
+     {
+      "t": "8-12s",
+      "say": "One stone stays in the light",
+      "tone": "ink",
+      "art": "Oval",
+      "big": "One",
+      "tint": "white"
+     },
+     {
+      "t": "12-15s",
+      "say": "The question fills the screen",
+      "tone": "ink",
+      "big": "Why this one?"
+     }
+    ],
+    "hook": "What makes you stop at one?",
+    "cap": "Some choices are quick, and some stay with you for years.\nWhich piece did you take the longest to choose?",
+    "prompt": "One 5-second vertical 9:16 shot of a single oval diamond on dark blue stone. The diamond stays completely rigid with unchanged facets, edges and proportions. The camera is locked. The surrounding light fades slowly until one soft beam rests on the stone. Macro lens, shallow depth of field, no people, no text, no logos.",
+    "source": "IDEX Online",
+    "url": "https://idexonline.com/FullArticle?Id=51587"
+   },
+   {
+    "kind": "video",
+    "format": "Reel, 12 seconds",
+    "title": "One diamond, two metals",
+    "why": "Half of the jewellers in an INSTORE survey sold more gold jewellery over the past year, and many say customers ask for yellow gold.",
+    "frames": [
+     {
+      "t": "0-3s",
+      "say": "An emerald cut in a white metal ring",
+      "tone": "blue",
+      "art": "Emerald",
+      "big": "White",
+      "tint": "white"
+     },
+     {
+      "t": "3-6s",
+      "say": "Light sweeps across and the scene darkens",
+      "tone": "ink",
+      "big": "Now look"
+     },
+     {
+      "t": "6-9s",
+      "say": "The same cut in yellow gold",
+      "tone": "paper",
+      "art": "Emerald",
+      "big": "Yellow",
+      "tint": "champagne"
+     },
+     {
+      "t": "9-12s",
+      "say": "Both rings rest side by side",
+      "tone": "ink",
+      "art": "Emerald",
+      "big": "Which one?"
+     }
+    ],
+    "hook": "Same diamond shape. New mood.",
+    "cap": "The metal around a stone quietly changes how it feels.\nDo you reach for yellow or white?",
+    "prompt": "One 5-second vertical 9:16 shot of a plain yellow gold ring set with one emerald-cut diamond, standing on cream stone. The ring and diamond stay completely rigid with unchanged facets. The camera glides slowly from left to right while warm window light moves across the metal. Shallow depth of field, no people, no text, no logos.",
+    "source": "INSTORE",
+    "url": "https://instoremag.com/yellow-gold-is-selling-itself-heres-how-jewelers-are-giving-it-a-push/"
+   },
+   {
+    "kind": "graphic",
+    "format": "Carousel, 4 slides",
+    "title": "The words on the label",
+    "why": "In September the World Jewellery Confederation made \"synthetic\" its only descriptor for lab-made diamonds. US rules dropped the word natural from the definition of a diamond in 2018.",
+    "frames": [
+     {
+      "t": "Slide 1",
+      "say": "Large words on a plain dark ground",
+      "tone": "ink",
+      "big": "Read the label"
+     },
+     {
+      "t": "Slide 2",
+      "say": "Natural: formed in the earth",
+      "tone": "blue",
+      "art": "Round",
+      "big": "Natural"
+     },
+     {
+      "t": "Slide 3",
+      "say": "Lab-made: grown by people, in a machine",
+      "tone": "paper",
+      "art": "Round",
+      "big": "Lab-made"
+     },
+     {
+      "t": "Slide 4",
+      "say": "A blank tag beside a stone",
+      "tone": "ink",
+      "art": "Round",
+      "big": "Ask first"
+     }
+    ],
+    "hook": "Two diamonds. One important word.",
+    "cap": "A clear word on a label helps everyone choose with confidence.\nWhat would you want a jeweller to explain first?",
+    "prompt": "One 4:5 still image of two round brilliant diamonds on a deep navy surface, each beside a small blank paper tag. Soft side light, crisp facets, realistic scale. The upper half is empty for a headline. No people, no text, no logos.",
+    "source": "The Diamond Press",
+    "url": "https://www.thediamondpress.com/post/the-2026-diamond-person-of-the-year"
+   },
+   {
+    "kind": "graphic",
+    "format": "Carousel, 4 slides",
+    "title": "Write the story down",
+    "why": "In a Jewelers Mutual study, 86% of heirloom owners wore inherited jewellery in the past year, but 53% received no paperwork with it.",
+    "frames": [
+     {
+      "t": "Slide 1",
+      "say": "An old ring on folded paper",
+      "tone": "paper",
+      "art": "Cushion",
+      "big": "Whose was it?",
+      "tint": "champagne"
+     },
+     {
+      "t": "Slide 2",
+      "say": "Write who wore it first",
+      "tone": "blue",
+      "big": "The name"
+     },
+     {
+      "t": "Slide 3",
+      "say": "Write where and when it was given",
+      "tone": "ink",
+      "big": "The day"
+     },
+     {
+      "t": "Slide 4",
+      "say": "Keep the note with the ring",
+      "tone": "paper",
+      "art": "Cushion",
+      "big": "Keep both",
+      "tint": "champagne"
+     }
+    ],
+    "hook": "Every ring has a first owner.",
+    "cap": "A few lines on paper can travel with a ring for generations.\nWhat story would you write down first?",
+    "prompt": "One 4:5 still image of a vintage-style yellow gold ring with a cushion-cut diamond resting on a folded blank sheet of cream paper. Gentle morning window light, soft shadows. The upper third is empty for a headline. No people, no text, no logos.",
+    "source": "National Jeweler",
+    "url": "https://nationaljeweler.com/articles/15620-jewelers-mutual-study-digs-into-heirloom-jewelry"
+   }
+  ]
+ }
+}
